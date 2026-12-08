@@ -85,7 +85,21 @@ function joinCaseScroll() {
   const scroller = caseRoot.querySelector('.ZRRuDw');
   if (!scroller || !scroller.firstElementChild) return;
   observer.disconnect();
+  scroller.style.overflowAnchor = 'none';
   scroller.prepend(caseNav, intro, caseStart);
+  if (!location.hash) {
+    const input = new AbortController();
+    const stop = () => input.abort();
+    for (const event of ['wheel','touchstart','pointerdown','keydown']) {
+      window.addEventListener(event, stop, {capture:true, passive:true, signal:input.signal});
+    }
+    const showIntro = () => {
+      if (!input.signal.aborted && !location.hash) scroller.scrollTo({top:0,behavior:'instant'});
+    };
+    showIntro();
+    scroller.addEventListener('scroll', showIntro, {passive:true, signal:input.signal});
+    setTimeout(stop, 1800);
+  }
   if (location.hash === '#' + caseStart.id) caseStart.scrollIntoView();
 }
 
