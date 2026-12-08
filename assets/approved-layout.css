@@ -26,7 +26,7 @@
 }
 .micu-about .label::after{content:"";height:1px;background:#bd84ad;flex:1}
 .micu-about h2{position:relative;padding-right:clamp(2rem,7vw,6rem)}
-.micu-about h2 .pearl-sparkle,.projects-heading h2 .pearl-sparkle{
+.micu-about h2 .pearl-sparkle,.projects-heading h2 .pearl-sparkle,#aura-destacada-titulo .pearl-sparkle{
  aspect-ratio:120/118;
  clip-path:none;
  background:url(editorial-micu.png) 93.2% 43.65% / 853.33% 1301.69% no-repeat;
@@ -43,7 +43,7 @@
 .micu-about h2 .pearl-sparkle{
  position:absolute;right:0;top:0;width:clamp(3.6rem,9vw,7.5rem);
 }
-.projects-heading h2 .pearl-sparkle{
+.projects-heading h2 .pearl-sparkle,#aura-destacada-titulo .pearl-sparkle{
  width:.95em;vertical-align:middle;margin-left:.05em;
 }
 #aura-destacada{background:linear-gradient(115deg,#fce7ee,#eed4f3);color:#35142e}
