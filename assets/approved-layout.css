@@ -72,3 +72,10 @@
   width:108%;
   flex-shrink:0;
 }
+/* Match the visible height of the cropped covers at any card width. */
+.project-carousel .project-media:has(img) {
+  aspect-ratio: 290 / 408.86;
+  flex-shrink: 0;
+}
+.project-carousel .project-caption { align-items: flex-start; }
+.project-carousel .project-caption > span { align-self: center; }
