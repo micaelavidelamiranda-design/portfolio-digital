@@ -1,0 +1,26 @@
+:root{--editorial:Georgia,"Times New Roman",serif;--plum:#35142e;--petal:#fff1f6}
+body:has(.micu-cover){color:var(--plum);background:var(--petal)}
+body:has(.micu-cover) header{background:#fff2f7;border-color:#d6a2c6}
+body:has(.micu-cover) .brand,body:has(.micu-cover) .links{font-family:var(--editorial)}
+body:has(.micu-cover) h1,body:has(.micu-cover) h2,body:has(.micu-cover) h3,.portfolio-starbucks-hero h1,.portfolio-case-nav a,#mockups-starbucks h2{font-family:var(--editorial)!important;font-style:italic;letter-spacing:-.055em}
+.micu-cover{background:radial-gradient(ellipse at 95% 28%,#edb2e6,transparent 64%),linear-gradient(105deg,#fff4f1,#fae2f4);overflow:hidden}
+.micu-hero{display:grid;grid-template-columns:1.35fr 1fr;align-items:center;gap:1rem;padding-block:clamp(3rem,8vw,7rem)}
+.micu-hero h1{font-size:clamp(3rem,7.4vw,7.3rem);line-height:.95}
+.micu-hero p{max-width:34rem;margin:1.25rem 0}
+.micu-art,.micu-card-art{background-image:url(editorial-micu.png);background-repeat:no-repeat}
+.micu-art{aspect-ratio:364/384;background-size:281.32% 400%;background-position:100% 9.11%;border-radius:38% 15% 37% 24%;box-shadow:0 0 2.5rem #f6b7e58c}
+body:has(.micu-cover) .button{background:#f7acd3;color:#35142e;border:1px solid #713c68;border-radius:999px}
+body:has(.micu-cover) .button:hover{background:#ffd1ea}
+.micu-about{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(1.5rem,6vw,5rem);align-items:center}
+.micu-about img{border:1px solid #713c68;border-radius:2rem;width:100%;max-height:520px;object-fit:cover;object-position:center 27%}
+.micu-about h2{margin:.8rem 0 1.2rem}
+.micu-about p:last-child{padding-top:1rem;border-top:1px solid #b679a5;max-width:38rem}
+body:has(.micu-cover) .work{background:linear-gradient(130deg,#ffeef5,#f4e1fb)}
+body:has(.micu-cover) .contact{background:#421c3c;color:#fff5fb}
+body:has(.micu-cover) .card{background:#fff7fb;border:1px solid #e0b7d6;border-radius:1.15rem}
+.micu-card-art{display:block;width:100%;aspect-ratio:300/260;background-size:341.333% 590.77%}
+.micu-card-art.starbucks{background-position:4.4% 99.5%}
+.micu-card-art.aura{background-position:49.8% 99.5%}
+.micu-card-art.tascani{background-position:96.7% 99.5%}
+@media(max-width:700px){.micu-hero,.micu-about{grid-template-columns:1fr}.micu-art{width:min(82%,340px);margin-inline:auto}.micu-about img{max-width:340px}}
+@media(pointer:fine){body{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28'%3E%3Cpath d='M3 3L24 15L14 17L9 25Z' fill='%23ffb3ce' stroke='%2335142e' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E") 3 3,auto}a,button,.card *{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Cpath d='M3 3L23 15L14 17L9 25Z' fill='%23ffb3ce' stroke='%2335142e' stroke-width='2' stroke-linejoin='round'/%3E%3Cpath d='M25 16Q26 22 31 23Q26 24 25 30Q24 24 19 23Q24 22 25 16Z' fill='%23fbe5ff' stroke='%2389519d'/%3E%3C/svg%3E") 3 3,pointer}}

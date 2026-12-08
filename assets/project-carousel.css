@@ -1,0 +1,43 @@
+.pearl-sparkle{
+ display:inline-block;vertical-align:top;width:.6em;aspect-ratio:1;
+ background:conic-gradient(from 18deg,#dea1d5,#fff,#9678c8,#ffe9fc,#b058a8,#fff,#dea1d5);
+ clip-path:polygon(50% 0%,60% 36%,100% 50%,61% 62%,50% 100%,38% 63%,0% 50%,38% 37%);
+}
+.micu-about h2 .pearl-sparkle{vertical-align:middle}
+body:has(.micu-cover) .work{
+ background:radial-gradient(ellipse at 85% 0%,#f1b9ecaa,transparent 58%),linear-gradient(130deg,#ffe8f2,#f7d7f4);
+ position:relative;
+}
+.work .wrap{position:relative}
+.projects-heading{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:1.4rem}
+.projects-heading h2{margin:0}
+.carousel-controls{display:flex;gap:.55rem}
+.carousel-controls button{border:1px solid #ac6ba5;border-radius:50%;height:2.65rem;width:2.65rem;color:#35142e;background:#fff0f8;font-size:1.55rem;line-height:1}
+.carousel-controls button:disabled{opacity:.38}
+.project-carousel.cards{
+ display:grid;grid-auto-flow:column;grid-template-columns:none;
+ grid-auto-columns:clamp(15rem,25vw,20rem);gap:1rem;
+ overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-color:#b478af #f9e0ef;padding:.45rem .25rem 1rem;
+}
+.project-carousel .card{min-width:0;scroll-snap-align:start}
+.project-carousel .card:focus-visible{outline-offset:-3px}
+.project-carousel .project-media{position:relative;aspect-ratio:290/392;padding:0;overflow:hidden;background:#efe0eb}
+.project-media img{display:block;width:100%;height:100%;aspect-ratio:auto;object-fit:cover}
+.project-media.origen img{object-position:53% center}
+.project-media.buen-gusto img{object-position:49% center}
+.project-media:is(.starbucks,.aura,.tascani,.trama,.lumea){
+ background-image:url(proyectos-editorial.png);background-size:748.966% 184.694%;background-position-y:46.4%;
+}
+.project-media.starbucks{background-position-x:1.6%}
+.project-media.aura{background-position-x:17.8%}
+.project-media.tascani{background-position-x:34.3%}
+.project-media.trama{background-position-x:50.2%}
+.project-media.lumea{
+ background-image:linear-gradient(to bottom,transparent 59%,#e2c3a0 88%),url(proyectos-editorial.png);
+ background-size:100% 100%,3290.9% 579.2%;
+ background-position:center,69.23% 26.7%;
+}
+.project-media.lumea .lumea-dropper{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 .5rem .75rem #57372859)}
+.project-carousel .project-caption{display:flex;align-items:center;justify-content:space-between;gap:.5rem;min-height:4.15rem;padding:.8rem 1rem}
+.project-caption h3{font-size:clamp(1.28rem,2vw,1.85rem)}
+@media(max-width:600px){.project-carousel.cards{grid-auto-columns:76%;gap:.7rem}.carousel-controls{gap:.3rem}.carousel-controls button{width:2.25rem;height:2.25rem}}

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portfolio digital de Micaela Videla Miranda, diseñadora visual y digital.">
+<title>Micaela Videla Miranda · Portfolio digital</title>
+<style>
+:root{--navy:#0b2239;--copper:#874d42;--orange:#ff945c;--cream:#f8f5f0;--green:#154d3a;--ink:#172c37;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--cream)}
+*{box-sizing:border-box}body{margin:0}img{display:block;max-width:100%}a{color:inherit}button{font:inherit;cursor:pointer}a:focus-visible,button:focus-visible{outline:3px solid #e76428;outline-offset:4px}h1,h2,h3,p{margin:0}p{line-height:1.6}h2{font-size:clamp(2.6rem,6vw,5.2rem);line-height:1;letter-spacing:-.065em}h3{font-size:1.6rem;letter-spacing:-.04em}section{scroll-margin-top:5rem}.wrap{width:min(100% - 3rem,1180px);margin-inline:auto}.skip{position:absolute;left:1rem;top:-6rem;z-index:9;background:white;padding:.8rem}.skip:focus{top:1rem}
+header{position:sticky;top:0;z-index:5;background:var(--cream);border-bottom:1px solid #ddd4cb}.nav{min-height:4.3rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}.brand{font-weight:800;text-decoration:none;letter-spacing:-.035em}.links{display:flex;gap:clamp(1rem,3vw,2.5rem)}.links a{text-decoration:none;font-weight:700}.links a:hover{text-decoration:underline}.nav-toggle{display:none}
+.banner{background:linear-gradient(90deg,#234568,var(--copper));color:white;border-bottom:8px solid var(--orange);padding:.85rem 0}.banner p{font-size:.9rem;text-align:right}.hero{color:white;background:var(--navy)}.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:end;min-height:clamp(450px,47vw,640px)}.hero-copy{align-self:center;padding:4rem 0}.hero h1{font-size:clamp(3.85rem,8.3vw,8.6rem);letter-spacing:-.082em;line-height:.87}.hero p{margin:1.5rem 0;color:#d9e4ec;max-width:33rem}.portrait{width:100%;max-height:615px;object-fit:contain;object-position:center bottom}.button{display:inline-block;border:0;background:var(--orange);color:var(--navy);padding:.85rem 1.2rem;border-radius:5px;font-weight:800;text-decoration:none}.button:hover{background:#ffae84}.section{padding:clamp(3.75rem,8vw,7rem) 0}.label{font-size:.83rem;text-transform:uppercase;letter-spacing:.13em;font-weight:800;margin-bottom:.8rem}.intro{display:grid;grid-template-columns:1fr 1.25fr;gap:2rem}.intro p{max-width:38rem;font-size:1.15rem}.work{background:#f0e9e0}.work h2{margin-bottom:1.8rem}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1rem}.card{display:flex;flex-direction:column;background:var(--cream);border-radius:10px;overflow:hidden;text-decoration:none;transition:transform .2s,box-shadow .2s}.card:hover,.card:focus-visible{transform:translateY(-5px);box-shadow:0 10px 23px #11263725}.card img{width:100%;aspect-ratio:1.55;object-fit:cover}.card div{padding:1.1rem 1.2rem}.card p{margin:.35rem 0 1rem}.card strong{margin-top:auto;font-size:.9rem;text-decoration:underline;text-underline-offset:3px}.case{background:#e0ebe3;color:var(--green)}.case-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(1.5rem,5vw,5rem)}.case p{margin-top:1rem}.case h2{max-width:8ch}.demo{background:#cbdcd0;border-radius:12px;display:grid;place-items:center;min-height:350px;position:relative;overflow:hidden}.demo img{width:min(100%,520px)}.demo button{position:absolute;bottom:1rem;right:1rem;background:#f8f5f0;border:0;border-radius:5px;padding:.6rem .8rem;color:var(--green);font-weight:700}.case a{display:inline-block;margin-top:1.5rem;font-weight:800;text-underline-offset:4px}.case dl{margin:1.25rem 0 0}.case dt{font-weight:800}.case dd{margin:.35rem 0}.contact{background:var(--navy);color:white}.contact p{margin:1rem 0 1.4rem}.contact .wrap{display:flex;align-items:end;justify-content:space-between;gap:1.25rem}.contact .button{white-space:nowrap}
+@media(max-width:700px){.wrap{width:calc(100% - 2.25rem)}.nav-toggle{display:block;background:transparent;border:1px solid var(--navy);border-radius:4px;padding:.45rem .7rem}.nav{position:relative}.links{display:none;position:absolute;top:100%;right:0;left:0;flex-direction:column;gap:0;background:var(--cream);padding:.65rem;border:1px solid #ddd4cb}.links.open{display:flex}.links a{padding:.8rem}.banner p{text-align:left}.hero-grid,.intro,.case-grid{grid-template-columns:1fr;min-height:0}.hero-copy{padding:3.25rem 0 0}.portrait{max-height:430px}.cards{grid-template-columns:1fr}.contact .wrap{display:block}.demo{min-height:0}}
+@media(min-width:701px) and (max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.hero-copy{animation:enter .55s ease-out both}@keyframes enter{from{opacity:.25;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}}
+</style>
+<style>#starbucks.case{background:#003d2c;color:#f9f5ed}#starbucks.case .label{color:#edcc77}#starbucks.case a{color:inherit}</style><link rel="stylesheet" href="assets/micu.css"><link rel="stylesheet" href="assets/project-carousel.css"><link rel="stylesheet" href="assets/approved-layout.css"></head>
+<body>
+<a class="skip" href="#main">Ir al contenido</a>
+<header><div class="nav wrap"><a class="brand" href="#inicio">Micaela Videla Miranda</a><button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menú</button><nav class="links" id="nav-links" aria-label="Navegación principal"><a href="#sobre-mi">Sobre mí</a><a href="#proyectos">Proyectos</a><a href="#contacto">Contacto</a></nav></div></header>
+<main id="main">
+<section id="inicio" class="micu-cover micu-cover-approved">
+ <h1 class="micu-screen-reader">Diseñadora visual &amp; digital</h1>
+ <a class="micu-cover-link" href="#proyectos">Ver proyectos</a>
+</section>
+<section id="sobre-mi" class="section"><div class="wrap micu-about">
+ <img src="assets/micu.webp" alt="Retrato de Micu" loading="lazy">
+ <div><p class="label">Sobre mí</p><h2>Hola,<br>soy Micu <span class="pearl-sparkle" aria-hidden="true"></span></h2>
+ <p>Tengo experiencia en visual merchandising y comunicación de marca, y desarrollé proyectos de diseño UX/UI e identidad visual. Hoy quiero seguir creciendo en roles que conecten lo visual, lo digital y lo comercial. Mi experiencia en retail me ayuda a entender cómo las personas encuentran, eligen y usan productos, tanto en una pantalla como en un local.</p></div>
+</div></section>
+<section id="proyectos" class="section work">
+ <div class="wrap">
+  <div class="projects-heading">
+   <h2>Proyectos <span class="pearl-sparkle" aria-hidden="true"></span></h2>
+   <div class="carousel-controls" aria-label="Desplazar proyectos">
+    <button type="button" data-carousel="previous" aria-controls="project-cards" aria-label="Proyecto anterior">‹</button>
+    <button type="button" data-carousel="next" aria-controls="project-cards" aria-label="Proyecto siguiente">›</button>
+   </div>
+  </div>
+  <div class="cards project-carousel" id="project-cards" tabindex="0" role="region" aria-label="Tarjetas de proyectos">
+  <a class='card' href='/portfoliodigital/starbucks/'><div class='project-media starbucks'><span role="img" aria-label="Vaso de café frío"></span></div><div class='project-caption'><h3>Starbucks</h3><p>Rediseño UX/UI de Starbucks Rewards.</p><span aria-hidden='true'>→</span></div></a>
+<a class='card' href='/portfoliodigital/aura/'><div class='project-media aura'><span role="img" aria-label="Esmaltes lilas sobre una bata de spa"></span></div><div class='project-caption'><h3>Aura</h3><p>Diseño UX/UI de una web app.</p><span aria-hidden='true'>→</span></div></a>
+<a class='card' href='/portfoliodigital/tascani/'><div class='project-media tascani'><span role="img" aria-label="Jean oscuro con etiqueta roja de SALE"></span></div><div class='project-caption'><h3>Tascani</h3><p>Campaña 360, diseño gráfico y dirección visual.</p><span aria-hidden='true'>→</span></div></a>
+<a class='card' href='/portfoliodigital/lumea/'><div class='project-media trama'><span role="img" aria-label="Lámpara cromada y sillón naranja"></span></div><div class='project-caption'><h3>TRAMA</h3><p>Diseño UX/UI de un marketplace de arte y diseño.</p><span aria-hidden='true'>→</span></div></a>
+<a class='card' href='/portfoliodigital/lumea-2/'><div class='project-media lumea'><img src="assets/lumea-portada.png" alt="Gotero Lumea sobre el agua con luz dorada" loading="lazy"></div><div class='project-caption'><h3>Lumea</h3><p>Branding, identidad visual y contenido.</p><span aria-hidden='true'>→</span></div></a>
+<a class='card' href='/portfoliodigital/origenstudio/'><div class='project-media origen'><img src="assets/origen-original.png" alt="Celular con el perfil de Origen Studio" loading="lazy"></div><div class='project-caption'><h3>Origen Studio</h3><p>Identidad visual, piezas gráficas y contenido.</p><span aria-hidden='true'>→</span></div></a>
+<a class='card' href='/portfoliodigital/buengustobebidas/'><div class='project-media buen-gusto'><img src="assets/buen-gusto-original.png" alt="Tarjetas negras y doradas de Buen Gusto Bebidas" loading="lazy"></div><div class='project-caption'><h3>Buen Gusto Bebidas</h3><p>Branding, identidad visual y packaging.</p><span aria-hidden='true'>→</span></div></a>
+  </div>
+ </div>
+</section>
+<section id="aura-destacada" class="section" aria-labelledby="aura-destacada-titulo">
+ <div class="wrap aura-feature">
+  <div>
+   <p class="label">Mi primer proyecto de UX/UI</p>
+   <h2 id="aura-destacada-titulo">Aura <span class="pearl-sparkle" aria-hidden="true"></span></h2>
+   <p>Diseñé una app para encontrar y reservar servicios de bienestar cerca tuyo, según cómo te sentís.</p>
+   <a class="button" href="portfoliodigital/aura/">Ver caso completo <span aria-hidden="true">→</span></a>
+  </div>
+  <video controls playsinline preload="metadata" width="1280" height="720" poster="assets/aura-destacada.jpg" aria-label="Video del logo de Aura en peluche">
+   <source src="portfoliodigital/aura/intro-aura.mp4" type="video/mp4">
+   <a href="portfoliodigital/aura/intro-aura.mp4">Abrir el video de Aura</a>
+  </video>
+ </div>
+</section><section id="contacto" class="section contact"><div class="wrap"><div><h2>Contacto</h2><p>Estoy abierta a conversar sobre proyectos de diseño visual, digital y retail.</p></div><a class="button" href="mailto:micaelavidelamiranda@gmail.com">Escribime</a></div></section>
+</main>
+<script>
+const menu = document.querySelector('.nav-toggle');
+const nav = document.querySelector('.links');
+function setMenu(open) {
+  nav.classList.toggle('open', open);
+  menu.setAttribute('aria-expanded', String(open));
+}
+menu.addEventListener('click', () => setMenu(menu.getAttribute('aria-expanded') === 'false'));
+nav.addEventListener('click', event => { if (event.target.closest('a')) setMenu(false); });
+document.addEventListener('keydown', event => { if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') { setMenu(false); menu.focus(); } });
+</script>
+<script defer src="assets/project-carousel.js"></script></body>
+</html>
