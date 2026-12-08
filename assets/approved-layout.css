@@ -52,4 +52,23 @@
 .aura-feature p:not(.label){max-width:34ch;margin-bottom:1.25rem}
 .aura-feature video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:1.35rem;background:#f1e5dc}
 @media(max-width:720px){.aura-feature{grid-template-columns:1fr}}
-.contact-links { display: flex; flex-wrap: wrap; gap: .65rem; }
+.contact-links { display:flex; gap:.8rem; flex-shrink:0; }
+.contact-links a {
+  display:grid;
+  place-items:center;
+  width:46px;
+  height:46px;
+  border-radius:50%;
+  background:#f9d7e9;
+  color:#421c3c;
+}
+.contact-links svg { width:24px; height:24px; fill:none; stroke:currentColor; stroke-width:1.7; stroke-linejoin:round; }
+.contact-links a:hover { background:#fff7fb; }
+.contact-links a:focus-visible { outline:2px solid white; outline-offset:4px; }
+@media (min-width:701px) { .contact .wrap { align-items:center; } }
+/* Crop the rounded corners already printed on the four source photos. */
+.project-carousel .project-media:is(.starbucks,.aura,.tascani,.trama) {
+  margin:-5% -4% 0;
+  width:108%;
+  flex-shrink:0;
+}

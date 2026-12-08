@@ -17,7 +17,7 @@ body:has(.micu-cover) .button:hover{background:#ffd1ea}
 .micu-about p:last-child{padding-top:1rem;border-top:1px solid #b679a5;max-width:38rem}
 body:has(.micu-cover) .work{background:linear-gradient(130deg,#ffeef5,#f4e1fb)}
 body:has(.micu-cover) .contact{background:#421c3c;color:#fff5fb}
-body:has(.micu-cover) .card{background:#fff7fb;border:1px solid #e0b7d6;border-radius:1.15rem}
+body:has(.micu-cover) .card{background:#fff7fb;border:0;border-radius:1.15rem}
 .micu-card-art{display:block;width:100%;aspect-ratio:300/260;background-size:341.333% 590.77%}
 .micu-card-art.starbucks{background-position:4.4% 99.5%}
 .micu-card-art.aura{background-position:49.8% 99.5%}
