@@ -52,3 +52,4 @@
 .aura-feature p:not(.label){max-width:34ch;margin-bottom:1.25rem}
 .aura-feature video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:1.35rem;background:#f1e5dc}
 @media(max-width:720px){.aura-feature{grid-template-columns:1fr}}
+.contact-links { display: flex; flex-wrap: wrap; gap: .65rem; }
