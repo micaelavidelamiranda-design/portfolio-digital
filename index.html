@@ -14,7 +14,15 @@ header{position:sticky;top:0;z-index:5;background:var(--cream);border-bottom:1px
 @media(min-width:701px) and (max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.hero-copy{animation:enter .55s ease-out both}@keyframes enter{from{opacity:.25;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}}
 </style>
-<style>#starbucks.case{background:#003d2c;color:#f9f5ed}#starbucks.case .label{color:#edcc77}#starbucks.case a{color:inherit}</style><link rel="stylesheet" href="assets/micu.css"><link rel="stylesheet" href="assets/project-carousel.css"><link rel="stylesheet" href="assets/approved-layout.css"></head>
+<style>#starbucks.case{background:#003d2c;color:#f9f5ed}#starbucks.case .label{color:#edcc77}#starbucks.case a{color:inherit}</style><link rel="stylesheet" href="assets/micu.css"><link rel="stylesheet" href="assets/project-carousel.css"><link rel="stylesheet" href="assets/approved-layout.css"><style>
+#sobre-mi .micu-about>div{min-width:0}
+#sobre-mi .micu-about p+p{margin-top:12px;border:0;padding-top:0}
+.micu-tools{margin:22px 0 0;border-top:1px solid #cc98b7;color:#411d36;font:15px/1.45 Arial,sans-serif}
+.micu-tools dt{margin:14px 0 5px;font:bold italic 19px/1.2 Georgia,serif}
+.micu-tools dd{margin:0;display:flex;flex-wrap:wrap;gap:5px 15px}
+.micu-tools dd span{display:inline-flex;align-items:center;gap:6px}
+.micu-tools dd span:before{content:"✦";color:#aa436c;font-size:13px}
+</style></head>
 <body>
 <a class="skip" href="#main">Ir al contenido</a>
 <header><div class="nav wrap"><a class="brand" href="#inicio">Micaela Videla Miranda</a><button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menú</button><nav class="links" id="nav-links" aria-label="Navegación principal"><a href="#sobre-mi">Sobre mí</a><a href="#proyectos">Proyectos</a><a href="#contacto">Contacto</a></nav></div></header>
@@ -26,7 +34,13 @@ header{position:sticky;top:0;z-index:5;background:var(--cream);border-bottom:1px
 <section id="sobre-mi" class="section"><div class="wrap micu-about">
  <img src="assets/micu.webp" alt="Retrato de Micu" loading="lazy">
  <div><p class="label">Sobre mí</p><h2>Hola,<br>soy Micu <span class="pearl-sparkle" aria-hidden="true"></span></h2>
- <p>Tengo experiencia en visual merchandising y comunicación de marca, y desarrollé proyectos de diseño UX/UI e identidad visual. Hoy quiero seguir creciendo en roles que conecten lo visual, lo digital y lo comercial. Mi experiencia en retail me ayuda a entender cómo las personas encuentran, eligen y usan productos, tanto en una pantalla como en un local.</p></div>
+ <p><strong>Soy diseñadora UX/UI y visual, con experiencia en visual merchandising y comunicación de marca.</strong></p>
+ <p>En los locales aprendí a observar qué llama la atención, cómo se orientan las personas y qué les cuesta encontrar. Hoy llevo esa mirada a mis proyectos digitales, desde las entrevistas con usuarios hasta los prototipos interactivos en Figma.</p>
+ <dl class="micu-tools">
+ <dt>Diseño</dt><dd><span>Figma</span><span>Illustrator</span><span>Photoshop</span><span>InDesign</span><span>Canva</span></dd>
+ <dt>Inteligencia artificial</dt><dd><span>ChatGPT</span><span>Codex</span></dd>
+ <dt>Desarrollo con asistencia de IA</dt><dd><span>HTML</span><span>CSS</span><span>JavaScript</span><span>GitHub</span><span>Vercel</span></dd>
+ </dl></div>
 </div></section>
 <section id="proyectos" class="section work">
  <div class="wrap">
