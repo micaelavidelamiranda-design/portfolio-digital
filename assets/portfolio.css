@@ -1,0 +1,47 @@
+.portfolio-brand {
+  display: inline-grid; place-items: center; min-width: 48px; min-height: 44px;
+}
+.brand-sparkle {
+  display: block; width: 48px; aspect-ratio: 120/118;
+  background: url(editorial-micu.png) 93.2% 43.65% / 853.33% 1301.69% no-repeat;
+  mask-image: radial-gradient(ellipse,#000 47%,transparent 75%);
+}
+.nav-toggle { color: var(--plum); }
+.nav-toggle span { display: block; width: 22px; height: 2px; margin: 4px auto; border-radius: 3px; background: currentColor; }
+#inicio.micu-cover-approved {
+  isolation: isolate; display: grid; align-content: center; aspect-ratio: 80/33;
+  background: #fbe5f0 url(micu-seda.jpg) center/cover; color: var(--plum);
+}
+#inicio::before { content: none; }
+.cover-film { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -1; pointer-events: none; }
+.cover-type { margin-left: 4.3%; width: 62%; padding-block: 1.25rem; }
+.cover-type h1 { font: italic 700 clamp(2.2rem,6.9vw,7.8rem)/.96 var(--editorial); margin: 0; color: var(--plum); }
+.cover-type p { margin: .68em 0 1em; font: italic 700 clamp(1.1rem,2.65vw,3rem)/1.15 var(--editorial); }
+.cover-type .button,.about-more { display: inline-flex; }
+body #sobre-mi .micu-about > img { border: 0; outline: 0; box-shadow: none; }
+.about-more { margin-top: 1.4rem; }
+.about-page { background: #fff1f6; color: var(--plum); }
+.about-page header { background: #fff2f7; border-color: #d6a2c6; }
+.about-page .links { font-family: var(--editorial); }
+.about-page .contact { background: #421c3c; color: #fff5fb; }
+.about-page h1,.about-page h2,.about-page h3 { font-family: var(--editorial); font-style: italic; letter-spacing: -.045em; }
+.about-intro,.about-split { display: grid; gap: clamp(2rem,6vw,5.5rem); align-items: center; grid-template-columns: minmax(0,.8fr) minmax(0,1.2fr); }
+.about-intro img { display: block; width: 100%; height: auto; border-radius: 2rem; }
+.about-intro h1 { font-size: clamp(3rem,6vw,6.5rem); line-height: .98; margin: .18em 0 .45em; }
+.about-page p { line-height: 1.65; }
+.about-intro p+p { margin-top: 1rem; }
+.about-split { align-items: start; padding-block: clamp(2rem,5vw,5rem); border-top: 1px solid #d6a2c6; }
+.about-split h2 { font-size: clamp(2.3rem,4vw,4rem); line-height: 1.05; margin: 0; }
+.about-list { list-style: none; margin: 0; padding: 0; }
+.about-list li+li,.interest+ .interest { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid #dfbbd2; }
+.about-page h3 { font-size: clamp(1.35rem,2.2vw,1.9rem); line-height: 1.15; margin: .2em 0; }
+.about-date { font-size: .875rem; color: #794165; }
+@media(max-width:700px) {
+  #inicio.micu-cover-approved { aspect-ratio:auto; min-height:clamp(215px,53vw,340px); }
+  .cover-type { width:67%; }
+  .cover-film { object-position:60% center; }
+  .nav-toggle { min-width:44px; min-height:44px; }
+  .about-intro,.about-split { grid-template-columns:1fr; gap:1.5rem; }
+  .about-intro img { max-width:340px; }
+}
+@media(prefers-reduced-motion:reduce) { .cover-film { display:none; } }

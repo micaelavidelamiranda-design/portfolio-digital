@@ -22,14 +22,18 @@ header{position:sticky;top:0;z-index:5;background:var(--cream);border-bottom:1px
 .micu-tools dd{margin:0;display:flex;flex-wrap:wrap;gap:5px 15px}
 .micu-tools dd span{display:inline-flex;align-items:center;gap:6px}
 .micu-tools dd span:before{content:"✦";color:#aa436c;font-size:13px}
-</style></head>
+</style><link rel="stylesheet" href="assets/portfolio.css"></head>
 <body>
 <a class="skip" href="#main">Ir al contenido</a>
-<header><div class="nav wrap"><a class="brand" href="#inicio">Micaela Videla Miranda</a><button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menú</button><nav class="links" id="nav-links" aria-label="Navegación principal"><a href="#sobre-mi">Sobre mí</a><a href="#proyectos">Proyectos</a><a href="#contacto">Contacto</a></nav></div></header>
+<header><div class="nav wrap"><a class="brand portfolio-brand" href="#inicio" aria-label="Micaela Videla Miranda, inicio"><span class="brand-sparkle" aria-hidden="true"></span></a><button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Menú de navegación"><span></span><span></span><span></span></button><nav class="links" id="nav-links" aria-label="Navegación principal"><a href="#sobre-mi">Sobre mí</a><a href="#proyectos">Proyectos</a><a href="#contacto">Contacto</a></nav></div></header>
 <main id="main">
-<section id="inicio" class="micu-cover micu-cover-approved">
- <h1 class="micu-screen-reader">Diseñadora visual &amp; digital</h1>
- <a class="micu-cover-link" href="#proyectos">Ver proyectos</a>
+<section id="inicio" class="micu-cover micu-cover-approved" aria-labelledby="portada-nombre">
+  <video class="cover-film" autoplay muted loop playsinline aria-hidden="true" tabindex="-1" poster="assets/micu-seda.jpg"><source src="assets/micu-seda.mp4" type="video/mp4"></video>
+  <div class="cover-type">
+    <h1 id="portada-nombre">Micaela Videla Miranda</h1>
+    <p>Diseñadora visual &amp; Digital</p>
+    <a class="button" href="#proyectos">Ver proyectos</a>
+  </div>
 </section>
 <section id="sobre-mi" class="section"><div class="wrap micu-about">
  <img src="assets/micu.webp" alt="Retrato de Micu" loading="lazy">
@@ -40,7 +44,8 @@ header{position:sticky;top:0;z-index:5;background:var(--cream);border-bottom:1px
  <dt>Diseño</dt><dd><span>Figma</span><span>Illustrator</span><span>Photoshop</span><span>InDesign</span><span>Canva</span></dd>
  <dt>Inteligencia artificial</dt><dd><span>ChatGPT</span><span>Codex</span><span>Gemini</span><span>Claude</span></dd>
  <dt>Desarrollo con asistencia de IA</dt><dd><span>HTML</span><span>CSS</span><span>JavaScript</span><span>GitHub</span><span>Vercel</span></dd>
- </dl></div>
+ </dl>
+ <a class="button about-more" href="about.html">Más sobre mí</a></div>
 </div></section>
 <section id="proyectos" class="section work">
  <div class="wrap">
@@ -75,7 +80,9 @@ header{position:sticky;top:0;z-index:5;background:var(--cream);border-bottom:1px
    <a href="portfoliodigital/aura/intro-aura.mp4">Abrir el video de Aura</a>
   </video>
  </div>
-</section><section id="contacto" class="section contact"><div class="wrap"><div><h2>Contacto</h2><p>Estoy abierta a conversar sobre proyectos de diseño visual, digital y retail.</p></div><nav class="contact-links" aria-label="Formas de contacto">
+</section>
+</main>
+<footer id="contacto" class="section contact"><div class="wrap"><div><h2>Contacto</h2><p>Estoy abierta a conversar sobre proyectos de diseño visual, digital y retail.</p></div><nav class="contact-links" aria-label="Formas de contacto">
  <a href="mailto:micaelavidelamiranda@gmail.com" title="Correo electrónico" aria-label="Enviar correo a micaelavidelamiranda@gmail.com">
   <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
  </a>
@@ -85,8 +92,7 @@ header{position:sticky;top:0;z-index:5;background:var(--cream);border-bottom:1px
  <a href="https://www.linkedin.com/in/micaelavidela/" title="LinkedIn" aria-label="Perfil de LinkedIn de Micaela Videla">
   <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M3 8h4v13H3ZM5 2a2.3 2.3 0 1 1 0 4.6A2.3 2.3 0 1 1 5 2ZM10 8h3.7v1.8C15 7.5 21.5 6 21.5 13.7V21h-4v-7c0-3.6-3.6-3.4-3.6 0v7H10Z"/></svg>
  </a>
-</nav></div></section>
-</main>
+</nav></div></footer>
 <script>
 const menu = document.querySelector('.nav-toggle');
 const nav = document.querySelector('.links');
